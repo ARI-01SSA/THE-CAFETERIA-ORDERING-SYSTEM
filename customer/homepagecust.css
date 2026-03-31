@@ -1,0 +1,112 @@
+.welcome {
+    font-weight: 600;
+    color: #333;
+}
+
+
+.welcome a:hover {
+    text-decoration: underline;
+}
+
+
+body {
+  overflow-x: hidden;
+}
+
+#cartSidebar {
+  position: fixed;
+  top: 0;
+  right: -320px; /* hidden */
+  width: 300px;
+  height: 100vh;
+  background: #f8f9fa;
+  border-left: 1px solid #ddd;
+  transition: right 0.3s ease;
+  overflow-y: auto;
+  z-index: 1050;
+}
+
+#cartSidebar.open {
+  right: 0;
+}
+
+
+#menuGrid {
+  transition: all 0.3s ease;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  display: none !important;
+}
+
+
+/*homepage*/
+/* Cart Sidebar */
+    #cartSidebar{
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 100vh;
+      width: 0;
+      overflow-x: hidden;
+      overflow-y: auto;
+      background: #f8f9fa;
+      border-left: 1px solid #ddd;
+      transition: 0.3s;
+      z-index: 9999;
+      padding: 0;
+    }
+
+    #cartSidebar.open{
+      width: 340px;
+      padding: 16px;
+    }
+
+    /* supaya content kiri tak masuk bawah sidebar */
+    body.cart-open{
+      padding-right: 340px;
+      transition: 0.3s;
+    }
+
+    /* Cart button */
+    #cartBtn{
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 9998;
+    }
+
+    .cart-item{
+      border-bottom: 1px solid #ddd;
+      padding: 10px 0;
+    }
+
+    .qty-box{
+      display: flex;
+      align-items: center;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      overflow: hidden;
+      width: 110px;
+      height: 36px;
+    }
+
+    .qty-box button{
+      width: 36px;
+      height: 36px;
+      border: none;
+      background: white;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .qty-box span{
+      flex: 1;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    .qty-box button:hover{
+      background: #eee;
+    }

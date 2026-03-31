@@ -1,0 +1,10 @@
+.custom-card {
+    max-width: 600px;       /* kawal lebar card */
+    margin: 30px auto;      /* center + margin atas bawah */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9; /* warna custom */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    padding: 20px;          /* ruang dalam card */
+}
+
